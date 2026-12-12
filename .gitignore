@@ -1,0 +1,25 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Firebase service account
+*firebase-adminsdk*.json
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# User uploads
+backend/uploads/*
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
